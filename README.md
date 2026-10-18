@@ -1,1 +1,1 @@
-I loves reading, exploring and working on meaningful projects
+I believe thing I see
