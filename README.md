@@ -1,3 +1,5 @@
-### Hello, I am Neel :)
+### Hello, I am Neel  :)
 
-I am interested in doing impactful AI safety work and contribute towards building better and safe AI
+I am interested in working on things that can make our world a better place to live
+
+Currently I am working in technical AI safety and collaborating with likeminded people on research projects that aim to make AI safe abd better
